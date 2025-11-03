@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+    <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+    .container {
+    display: grid;
+    grid-template-areas:
+        "header"
+        "footer"
+        "header header"
+        "footer footer"
+        "header header header"
+        "footer footer footer";
+    grid-template-columns: 1fr 5fr;
+    gap: 2px;
+    background-color: black;
+    padding: 5px;
+    }
+    @media screen and (min-width: 768px) {
+    .container div {
+    flex-direction: row;
+    padding: 8px;
+    }
+    }
+    .container div {
+    background-color: rgb(221, 233, 255);
+    flex-direction: column;
+    padding: 10px;
+    }
+    .container div.header {
+    position: sticky;
+    top:0;
+    font-size: 20px;
+    text-align: center;
+    }
+    .container div.footer {
+    font-size:18px;
+    font-family:'Franklin Gothic Medium';
+    text-align: center;
+    }
+    </style>
+    </head>
+    <body>
+    <nav>
+        <li>1. Northern White Rhinoceros</li>
+        <li>2. Vaquita</li>
+        <li>3. Hainan Gibbon</li>
+    </nav>
+
+    <h1>Top 3 Rarest Animals In The World</h1>
+
+    <div class="container">
+    <div class="header"><h2>1. Northern White Rhinoceros</h2></div>
+    <div class="footer"><h3>Poaching for their horns and habitat loss are the primary reasons for their decline.</h3></div>
+    <div class="header header"><h2>2. Vaquita</h2></div>
+    <div class="footer footer"><h3>This small porpoise is under threat primarily from illegal gillnet fishing aimed at capturing another species, the totoaba, whose bladder is highly valued.</h3></div>
+    <div class="header header header"><h2>3. Hainan Gibbon</h2></div>
+    <div class="footer footer footer"><h3>Deforestation and hunting have brought this species to the brink of extinction.</h3></div>
+    </div>
+    <section id="WDIM">
+            <h1 style="background-color: rgb(192, 61, 0); color: black;">What Does Critically Endangered Mean?</h1>
+                Being classified as “Critically Endangered” signifies that a species is on the brink of extinction in the wild.
+    </section>
+    <section id="WCWD">
+            <h1 style="background-color: gold; color: black;">What Can We Do About Endangerment?</h1>
+                People can help endangered species by protecting habitats, reducing pollution, making sustainable choices, and supporting conservation efforts.  
+    </section>
+    </body>
+</html>
